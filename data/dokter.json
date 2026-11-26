@@ -1,0 +1,26 @@
+[
+    {
+        "ID_Dokter": "DOK001",
+        "ID_Poli": "POL001",
+        "Nama_Dokter": "dr. Arga Mahendra, Sp.PD",
+        "No_Telp": "0812-3456-7801"
+    },
+    {
+        "ID_Dokter": "DOK002",
+        "ID_Poli": "POL002",
+        "Nama_Dokter": "drg. Clara Wijaya, Sp.KG",
+        "No_Telp": "0812-3456-7802"
+    },
+    {
+        "ID_Dokter": "DOK003",
+        "ID_Poli": "POL003",
+        "Nama_Dokter": "dr. Bima Putra, Sp.A",
+        "No_Telp": "0812-3456-7803"
+    },
+    {
+        "ID_Dokter": "DOK004",
+        "ID_Poli": "POL004",
+        "Nama_Dokter": "dr. Nadira Kusuma, Sp.JP",
+        "No_Telp": "0812-3456-7804"
+    }
+]

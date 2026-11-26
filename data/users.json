@@ -1,0 +1,51 @@
+[
+    {
+        "id_user": "USR001",
+        "email": "tamu@healix.id",
+        "password": "$2y$10$u/pWQK1gyxtgSM7JRgguoO9bu0Gkn1pfzmFqgR1OJFCpsdBvihjNm",
+        "role": "Tamu",
+        "ref_id": null
+    },
+    {
+        "id_user": "USR002",
+        "email": "muthi@healix.id",
+        "password": "$2y$10$u/pWQK1gyxtgSM7JRgguoO9bu0Gkn1pfzmFqgR1OJFCpsdBvihjNm",
+        "role": "Pasien",
+        "ref_id": "2530521004"
+    },
+    {
+        "id_user": "USR003",
+        "email": "pendaftaran@healix.id",
+        "password": "$2y$10$u/pWQK1gyxtgSM7JRgguoO9bu0Gkn1pfzmFqgR1OJFCpsdBvihjNm",
+        "role": "PetugasPendaftaran",
+        "ref_id": null
+    },
+    {
+        "id_user": "USR004",
+        "email": "dokter@healix.id",
+        "password": "$2y$10$u/pWQK1gyxtgSM7JRgguoO9bu0Gkn1pfzmFqgR1OJFCpsdBvihjNm",
+        "role": "Dokter",
+        "ref_id": "DOK001"
+    },
+    {
+        "id_user": "USR005",
+        "email": "kasir@healix.id",
+        "password": "$2y$10$u/pWQK1gyxtgSM7JRgguoO9bu0Gkn1pfzmFqgR1OJFCpsdBvihjNm",
+        "role": "Kasir",
+        "ref_id": null
+    },
+    {
+        "id_user": "USR006",
+        "email": "apoteker@healix.id",
+        "password": "$2y$10$u/pWQK1gyxtgSM7JRgguoO9bu0Gkn1pfzmFqgR1OJFCpsdBvihjNm",
+        "role": "Apoteker",
+        "ref_id": null
+    },
+    {
+        "id_user": "USR007",
+        "email": "admin@healix.id",
+        "password": "$2y$10$u/pWQK1gyxtgSM7JRgguoO9bu0Gkn1pfzmFqgR1OJFCpsdBvihjNm",
+        "role": "AdminRumahSakit",
+        "ref_id": null
+    }
+]

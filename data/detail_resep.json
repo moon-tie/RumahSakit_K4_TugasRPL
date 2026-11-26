@@ -1,0 +1,38 @@
+[
+    {
+        "ID_Resep": "RSP001",
+        "ID_Obat": "OBT001",
+        "Dosis": "3x1 tablet sesudah makan",
+        "Jumlah": 2
+    },
+    {
+        "ID_Resep": "RSP001",
+        "ID_Obat": "OBT003",
+        "Dosis": "1x1 tablet pagi hari",
+        "Jumlah": 1
+    },
+    {
+        "ID_Resep": "RSP002",
+        "ID_Obat": "OBT006",
+        "Dosis": "1x1 tablet pagi hari",
+        "Jumlah": 1
+    },
+    {
+        "ID_Resep": "RSP002",
+        "ID_Obat": "OBT003",
+        "Dosis": "1x1 tablet sesudah sarapan",
+        "Jumlah": 1
+    },
+    {
+        "ID_Resep": "RSP003",
+        "ID_Obat": "OBT002",
+        "Dosis": "3x1 kapsul sesudah makan (habiskan)",
+        "Jumlah": 1
+    },
+    {
+        "ID_Resep": "RSP003",
+        "ID_Obat": "OBT001",
+        "Dosis": "3x1 tablet bila nyeri",
+        "Jumlah": 1
+    }
+]

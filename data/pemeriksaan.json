@@ -1,0 +1,23 @@
+[
+    {
+        "ID_Pemeriksaan": "EXM001",
+        "ID_Pasien": "2530521004",
+        "ID_Dokter": "DOK001",
+        "Tgl_Pemeriksaan": "2026-11-10",
+        "Diagnosis": "Infeksi Saluran Pernapasan Akut (ISPA) Ringan & Kelelahan"
+    },
+    {
+        "ID_Pemeriksaan": "EXM002",
+        "ID_Pasien": "2530521004",
+        "ID_Dokter": "DOK004",
+        "Tgl_Pemeriksaan": "2026-11-22",
+        "Diagnosis": "Palpitasi Ringan & Defisiensi Mikronutrien"
+    },
+    {
+        "ID_Pemeriksaan": "EXM003",
+        "ID_Pasien": "2530521008",
+        "ID_Dokter": "DOK002",
+        "Tgl_Pemeriksaan": "2026-11-24",
+        "Diagnosis": "Gingivitis Ringan & Sensitivitas Enamel"
+    }
+]

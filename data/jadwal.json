@@ -1,0 +1,37 @@
+[
+    {
+        "ID_Jadwal": "JDW001",
+        "ID_Dokter": "DOK001",
+        "Hari": "Senin & Rabu",
+        "Jam": "08:00 - 12:00",
+        "Ruang": "Ruang Helix A-101"
+    },
+    {
+        "ID_Jadwal": "JDW002",
+        "ID_Dokter": "DOK001",
+        "Hari": "Jumat",
+        "Jam": "13:00 - 16:30",
+        "Ruang": "Ruang Helix A-101"
+    },
+    {
+        "ID_Jadwal": "JDW003",
+        "ID_Dokter": "DOK002",
+        "Hari": "Selasa & Kamis",
+        "Jam": "09:00 - 14:00",
+        "Ruang": "Ruang Lilac B-202"
+    },
+    {
+        "ID_Jadwal": "JDW004",
+        "ID_Dokter": "DOK003",
+        "Hari": "Senin - Kamis",
+        "Jam": "08:30 - 13:00",
+        "Ruang": "Ruang Pediatri C-105"
+    },
+    {
+        "ID_Jadwal": "JDW005",
+        "ID_Dokter": "DOK004",
+        "Hari": "Rabu & Sabtu",
+        "Jam": "10:00 - 15:00",
+        "Ruang": "Ruang Kardio D-301"
+    }
+]

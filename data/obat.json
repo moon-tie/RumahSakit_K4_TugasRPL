@@ -1,0 +1,44 @@
+[
+    {
+        "ID_Obat": "OBT001",
+        "Nama_Obat": "Paracetamol 500mg",
+        "Harga": 12000,
+        "Stok": 120,
+        "Satuan": "Strip"
+    },
+    {
+        "ID_Obat": "OBT002",
+        "Nama_Obat": "Amoxicillin 500mg",
+        "Harga": 28000,
+        "Stok": 85,
+        "Satuan": "Strip"
+    },
+    {
+        "ID_Obat": "OBT003",
+        "Nama_Obat": "Vitamin C + Zinc Complex",
+        "Harga": 35000,
+        "Stok": 95,
+        "Satuan": "Botol"
+    },
+    {
+        "ID_Obat": "OBT004",
+        "Nama_Obat": "Omeprazole 20mg",
+        "Harga": 24000,
+        "Stok": 60,
+        "Satuan": "Strip"
+    },
+    {
+        "ID_Obat": "OBT005",
+        "Nama_Obat": "Loratadine 10mg",
+        "Harga": 18000,
+        "Stok": 70,
+        "Satuan": "Strip"
+    },
+    {
+        "ID_Obat": "OBT006",
+        "Nama_Obat": "Bisoprolol 5mg",
+        "Harga": 45000,
+        "Stok": 40,
+        "Satuan": "Strip"
+    }
+]

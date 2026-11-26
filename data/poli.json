@@ -1,0 +1,18 @@
+[
+    {
+        "ID_Poli": "POL001",
+        "Nama_Poli": "Poli Umum & Keluarga"
+    },
+    {
+        "ID_Poli": "POL002",
+        "Nama_Poli": "Poli Gigi & Estetika"
+    },
+    {
+        "ID_Poli": "POL003",
+        "Nama_Poli": "Poli Anak & Tumbuh Kembang"
+    },
+    {
+        "ID_Poli": "POL004",
+        "Nama_Poli": "Poli Jantung & Kardiovaskular"
+    }
+]

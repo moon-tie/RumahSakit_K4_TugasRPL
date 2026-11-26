@@ -1,0 +1,18 @@
+[
+    {
+        "id_pembayaran": "PAY001",
+        "ID_Pasien": "2530521004",
+        "ID_Resep": "RSP001",
+        "tgl_bayar": "2026-11-10",
+        "total_bayar": 59000,
+        "metode_bayar": "QRIS"
+    },
+    {
+        "id_pembayaran": "PAY002",
+        "ID_Pasien": "2530521008",
+        "ID_Resep": "RSP003",
+        "tgl_bayar": "2026-11-24",
+        "total_bayar": 40000,
+        "metode_bayar": "Transfer Bank"
+    }
+]

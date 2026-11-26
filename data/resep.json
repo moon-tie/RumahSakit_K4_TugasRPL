@@ -1,0 +1,23 @@
+[
+    {
+        "ID_Resep": "RSP001",
+        "ID_Pemeriksaan": "EXM001",
+        "Tgl_Resep": "2026-11-10",
+        "Status_Obat": "Diserahkan",
+        "Tgl_Diserahkan": "2026-11-10"
+    },
+    {
+        "ID_Resep": "RSP002",
+        "ID_Pemeriksaan": "EXM002",
+        "Tgl_Resep": "2026-11-22",
+        "Status_Obat": "Menunggu",
+        "Tgl_Diserahkan": null
+    },
+    {
+        "ID_Resep": "RSP003",
+        "ID_Pemeriksaan": "EXM003",
+        "Tgl_Resep": "2026-11-24",
+        "Status_Obat": "Menunggu",
+        "Tgl_Diserahkan": null
+    }
+]

@@ -1,0 +1,42 @@
+[
+    {
+        "ID_Pendaftaran": "REG001",
+        "ID_Pasien": "2530521004",
+        "ID_Poli": "POL001",
+        "ID_Dokter": "DOK001",
+        "Tgl_Pendaftaran": "2026-11-10",
+        "Status": "Selesai"
+    },
+    {
+        "ID_Pendaftaran": "REG002",
+        "ID_Pasien": "2530521004",
+        "ID_Poli": "POL004",
+        "ID_Dokter": "DOK004",
+        "Tgl_Pendaftaran": "2026-11-22",
+        "Status": "Selesai"
+    },
+    {
+        "ID_Pendaftaran": "REG003",
+        "ID_Pasien": "2530521004",
+        "ID_Poli": "POL001",
+        "ID_Dokter": "DOK001",
+        "Tgl_Pendaftaran": "2026-11-26",
+        "Status": "Siap Diperiksa"
+    },
+    {
+        "ID_Pendaftaran": "REG004",
+        "ID_Pasien": "2530521008",
+        "ID_Poli": "POL002",
+        "ID_Dokter": "DOK002",
+        "Tgl_Pendaftaran": "2026-11-24",
+        "Status": "Selesai"
+    },
+    {
+        "ID_Pendaftaran": "REG005",
+        "ID_Pasien": "2530521009",
+        "ID_Poli": "POL003",
+        "ID_Dokter": "DOK003",
+        "Tgl_Pendaftaran": "2026-11-26",
+        "Status": "Menunggu"
+    }
+]
